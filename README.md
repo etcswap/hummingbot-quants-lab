@@ -2,15 +2,29 @@
 
 Python framework for quantitative trading research with Hummingbot. Built for data collection, backtesting, strategy development, and automated deployment.
 
+## ETCswap Support
+
+This branch includes support for [ETCswap](https://etcswap.org) research on Ethereum Classic:
+
+- **CEX Data**: Collect ETC price data from gate_io, binance, and other exchanges
+- **DEX Data**: Connect to ETCswap via Gateway for live prices
+- **Pool Screening**: Monitor ETC pools via GeckoTerminal API
+- **Arbitrage Research**: Analyze CEX/DEX price spreads
+
+See [docs/etcswap/](docs/etcswap/) for setup instructions and research guides.
+
 ## Quick Start
 
 ### Installation
 
 ```bash
-git clone https://github.com/hummingbot/quants-lab.git
-cd quants-lab
+git clone https://github.com/etcswap/hummingbot-quants-lab.git
+cd hummingbot-quants-lab
+git checkout etcswap
 make install
 ```
+
+> **Note:** This uses the ETCswap fork. Once merged upstream, use `https://github.com/hummingbot/quants-lab.git`.
 
 The installer sets up:
 - Conda environment (Python 3.12)
